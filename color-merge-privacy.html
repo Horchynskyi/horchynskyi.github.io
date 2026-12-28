@@ -44,6 +44,7 @@
   <ul>
     <li>The Game has no accounts and does not ask for your name, email, phone number, contacts, photos or location.</li>
     <li>Your game progress, coins, boosters and settings are stored only on your device.</li>
+    <li>The Game sends gameplay statistics and crash reports to Google Firebase, so we can fix errors and improve the levels. They do not contain your name or contacts.</li>
     <li>The Game shows ads provided by Google AdMob. Google may collect device identifiers, IP address and ad interaction data to serve and measure ads, as described below.</li>
     <li>Where the law requires it (for example in the EEA and UK), you are asked for consent first and can change your choice in the Game at any time.</li>
   </ul>
@@ -51,7 +52,8 @@
   <h2>2. Data stored on your device</h2>
   <p>The Game saves your level progress, coins, crystals, boosters, daily tasks, achievements, the list of
   products you bought and your settings (such as sound, music and vibration) in the app’s storage on your
-  device. This data is not sent to us or to our servers. It is deleted when you clear the app’s data or
+  device. This saved game is not uploaded
+  to any server; some events about how the Game is played are sent as statistics (section 5). It is deleted when you clear the app’s data or
   uninstall the Game. If backup is turned on in your device’s settings, Android may keep a copy of it in your
   own Google account; we have no access to that copy.</p>
 
@@ -79,9 +81,25 @@
   <p>You can buy optional items, such as coins, crystals, boosters or the removal of interstitial ads. Payments are
   handled entirely by Google Play. We do not receive or store your card or bank details. The Game only
   receives from Google Play which product was bought and a purchase token, uses them on your device to give
-  you the item, and does not send them to us. You can see your purchases in your Google Play account.</p>
+  you the item, and does not send the token to us. You can see your purchases in your Google Play account.</p>
 
-  <h2>5. Your consent and choices</h2>
+  <h2>5. Statistics and crash reports (Google Firebase)</h2>
+  <p>The Game uses Google Analytics for Firebase and Firebase Crashlytics to see how the levels are played
+  and to find and fix errors. They collect:</p>
+  <ul>
+    <li><strong>Gameplay events</strong>: for example levels started, finished or left, boosters used, ads shown,
+    screens opened, whether notifications were allowed and which one brought you back, and purchases made in the Game (the product, not your payment details);</li>
+    <li><strong>Crash and error reports</strong>: what failed in the Game, the level being played and the state of the device;</li>
+    <li><strong>Device information</strong>: model, operating system version, language, app version, and the
+    approximate country or city derived from the IP address;</li>
+    <li><strong>App installation identifiers</strong> created by Firebase, which are reset when you uninstall the Game.
+    The Advertising ID is not used for these statistics.</li>
+  </ul>
+  <p>We use this data only to measure and improve the Game, not for advertising. Google processes it on our behalf; see
+  <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy and Security in Firebase</a>.
+  The data is encrypted in transit.</p>
+
+  <h2>6. Your consent and choices</h2>
   <ul>
     <li><strong>Consent (EEA, UK, Switzerland).</strong> When you first open the Game in these regions, a consent
     message from Google’s User Messaging Platform asks whether your data may be used for personalized ads and related
@@ -93,30 +111,34 @@
     <li><strong>Device settings.</strong> You can reset or delete your Advertising ID, or opt out of ads
     personalization, in your device settings (<em>Settings → Google → Ads</em> or <em>Settings → Privacy → Ads</em>,
     depending on your device).</li>
+    <li><strong>Notifications.</strong> With your permission the Game may remind you to come back. The reminders are planned
+    on your device, nothing is sent for them. You can turn them off in your device settings.</li>
     <li>If you decline personalization, you may still see non-personalized or limited ads, which use data only
     for purposes such as frequency capping, fraud prevention and measurement.</li>
   </ul>
 
-  <h2>6. Sharing of data</h2>
+  <h2>7. Sharing of data</h2>
   <p>We do not sell your personal information and do not share it with third parties ourselves.
-  The only third party that receives data from the Game is Google, through the Google Mobile Ads SDK
-  and the User Messaging Platform, for the advertising purposes described in section 3.</p>
+  The only third party that receives data from the Game is Google: through the Google Mobile Ads SDK
+  and the User Messaging Platform for the advertising purposes described in section 3, through
+  Google Play Billing for purchases (section 4), and through Firebase for statistics and crash reports (section 5).</p>
 
-  <h2>7. Data retention and deletion</h2>
-  <p>We do not keep any data about you on our servers. Game data stays on your device until you clear
-  the app’s data or uninstall the Game. Data collected by Google is retained according to Google’s
-  policies. To ask a question or make a privacy request, contact us at the email below.</p>
+  <h2>8. Data retention and deletion</h2>
+  <p>We do not run servers of our own that keep data about you. The saved game stays on your device until you clear
+  the app’s data or uninstall the Game. Statistics and crash reports are kept in
+  Firebase for a limited time and then deleted; other data collected by Google is retained according to
+  Google’s policies. To ask a question or make a privacy request, contact us at the email below.</p>
 
-  <h2>8. Children</h2>
+  <h2>9. Children</h2>
   <p>The Game is not directed at children under 13, and we do not knowingly collect personal
   information from children. Ads in the Game are not targeted at children. If you believe a child has
   provided personal information, please contact us and we will help resolve it.</p>
 
-  <h2>9. Changes to this policy</h2>
+  <h2>10. Changes to this policy</h2>
   <p>We may update this Privacy Policy when the Game changes. The updated version will be posted on this
   page with a new “Last updated” date.</p>
 
-  <h2>10. Contact</h2>
+  <h2>11. Contact</h2>
   <p>If you have questions about this Privacy Policy, contact us at
   <a href="mailto:horchynskyi@gmail.com">horchynskyi@gmail.com</a>.</p>
     </article>
